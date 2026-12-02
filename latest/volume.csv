@@ -1,2 +1,5 @@
 ticker,date,price,pct_change_1d,volume,avg_volume,volume_ratio,avg_dollar_volume,spac_like,near_earnings,nearest_earnings_date,days_from_earnings
-AEHL,2026-11-27,12.9,80.67,5121748,1619171,3.16,26215851.0,False,False,2012-11-14,5126
+RETO,2026-11-30,11.85,116.24,31173482,1278113,24.39,7457900.0,False,,,
+SMMT,2026-11-30,20.41,92.0,63258861,7021174,9.01,90080314.0,False,False,2026-11-04,26.0
+MRNA,2026-11-30,243.8,6.63,37225421,9250370,4.02,2139602726.0,False,False,2026-11-06,24.0
+BIP,2026-11-30,48.5,6.77,9486390,2808641,3.38,118070643.0,False,False,2026-11-06,24.0
