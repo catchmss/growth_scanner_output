@@ -1,0 +1,5 @@
+ticker,date,price,pct_change_1d,volume,avg_volume,volume_ratio,avg_dollar_volume,spac_like,near_earnings,nearest_earnings_date,days_from_earnings
+GTLB,2026-12-02,53.71,12.91,20109525,2942896,6.83,138020475.0,False,True,2026-12-01,1.0
+LFTO,2026-12-02,26.21,9.35,10111472,1963073,5.15,45091279.0,False,False,2026-11-12,20.0
+JEM,2026-12-02,31.94,127.66,19261328,5267124,3.66,72462018.0,False,,,
+RETO,2026-12-02,30.99,176.94,10225362,3025092,3.38,28177408.0,False,,,
