@@ -255,6 +255,14 @@
     "volume": "volume.html",
     "ttm": "ttm.html"
    }
+  },
+  {
+   "date": "2026-12-03",
+   "reports": {
+    "scan": "scan.html",
+    "volume": "volume.html",
+    "ttm": "ttm.html"
+   }
   }
  ]
 }
