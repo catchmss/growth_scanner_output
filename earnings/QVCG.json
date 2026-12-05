@@ -1,1 +1,1 @@
-{"ticker": "QVCG", "days_to_earnings": 122.70997837527779, "eps": [{"quarter_end": "2025-09-30", "value": -8990524.43, "yoy_pct": null, "qoq_pct": null}], "revenue": [{"quarter_end": "2025-09-30", "value": 2213000000, "yoy_pct": null, "qoq_pct": null}], "exported_at": "2026-11-28"}
+{"ticker": "QVCG", "days_to_earnings": null, "eps": [{"quarter_end": "2025-09-30", "value": -8990524.43, "yoy_pct": null, "qoq_pct": null}], "revenue": [{"quarter_end": "2025-09-30", "value": 2213000000, "yoy_pct": null, "qoq_pct": null}], "exported_at": "2026-12-05"}
