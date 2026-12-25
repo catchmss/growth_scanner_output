@@ -229,45 +229,6 @@
   </header>
 
   <section class="sec">
-    <p class="section-label">How it did (backtest)</p>
-    <div class="results"><div class="res">
-      <div class="res-top"><h3>Nasdaq-100: QQQ / TQQQ</h3><span>Feb 2010 – Dec 2026, real fund data</span></div>
-      <div class="headline">
-        <div><b>+13.3 pts</b>a year more than QQQ</div>
-        <div><b>&minus;56%</b>worst drop, vs &minus;82% holding TQQQ</div>
-      </div>
-      <div class="bars"><h4>Return per year</h4><div class="bar one"><span class="lab">QQQ buy &amp; hold</span><span class="track"><span class="fill f-one" style="display:block;width:47.7%"></span></span><span class="val">18.7%</span></div><div class="bar three"><span class="lab">TQQQ buy &amp; hold</span><span class="track"><span class="fill f-three" style="display:block;width:100.0%"></span></span><span class="val">39.2%</span></div><div class="bar strat"><span class="lab">1-3-125</span><span class="track"><span class="fill f-strat" style="display:block;width:81.6%"></span></span><span class="val">32.0%</span></div><h4>Worst drop (peak to low)</h4><div class="bar one"><span class="lab">QQQ buy &amp; hold</span><span class="track"><span class="fill f-one" style="display:block;width:35.0%"></span></span><span class="val">&minus;35%</span></div><div class="bar three"><span class="lab">TQQQ buy &amp; hold</span><span class="track"><span class="fill f-three" style="display:block;width:82.0%"></span></span><span class="val">&minus;82%</span></div><div class="bar strat"><span class="lab">1-3-125</span><span class="track"><span class="fill f-strat" style="display:block;width:56.0%"></span></span><span class="val">&minus;56%</span></div></div>
-    </div><div class="res">
-      <div class="res-top"><h3>S&P 500: SPY / SPXL</h3><span>Nov 2008 – Dec 2026, real fund data</span></div>
-      <div class="headline">
-        <div><b>+12.1 pts</b>a year more than SPY</div>
-        <div><b>&minus;52%</b>worst drop, vs &minus;77% holding SPXL</div>
-      </div>
-      <div class="bars"><h4>Return per year</h4><div class="bar one"><span class="lab">SPY buy &amp; hold</span><span class="track"><span class="fill f-one" style="display:block;width:52.5%"></span></span><span class="val">13.9%</span></div><div class="bar three"><span class="lab">SPXL buy &amp; hold</span><span class="track"><span class="fill f-three" style="display:block;width:100.0%"></span></span><span class="val">26.5%</span></div><div class="bar strat"><span class="lab">1-3-125</span><span class="track"><span class="fill f-strat" style="display:block;width:98.1%"></span></span><span class="val">26.0%</span></div><h4>Worst drop (peak to low)</h4><div class="bar one"><span class="lab">SPY buy &amp; hold</span><span class="track"><span class="fill f-one" style="display:block;width:34.0%"></span></span><span class="val">&minus;34%</span></div><div class="bar three"><span class="lab">SPXL buy &amp; hold</span><span class="track"><span class="fill f-three" style="display:block;width:77.0%"></span></span><span class="val">&minus;77%</span></div><div class="bar strat"><span class="lab">1-3-125</span><span class="track"><span class="fill f-strat" style="display:block;width:52.0%"></span></span><span class="val">&minus;52%</span></div></div>
-    </div></div>
-    <div class="caveat"><b>Not tested through the big crashes.</b> These results use real fund prices only, and the 3&times; funds are young:
-      <b>TQQQ launched in Feb 2010</b> and <b>SPXL in Nov 2008</b>. So neither the <b>2000&ndash;02 dot-com crash</b> nor the main
-      <b>2008 financial crisis</b> is in the test. SPXL&#39;s record catches only the last months of 2008&ndash;09, from its launch to the Mar 2009 low.
-      How the strategy behaves in a crash like those is unknown, and could be much worse than the drops shown here.</div>
-    <p class="small">Real fund prices only, dividends included, trades at the next close, 0.05% per switch, no taxes.
-      The extra return comes from leverage: return per unit of risk is about the same as SPY buy &amp; hold. The switch&#39;s job is to cut the 3&times; fund&#39;s drops.</p>
-  </section>
-
-  <section class="sec">
-    <div class="risk">
-      <h3><i>!</i>Risks: read before using</h3>
-      <ul>
-        <li><b>Big drops are normal.</b> With real funds it has already fallen 52% (SPY / SPXL, 2020) and 56% (QQQ / TQQQ, 2022) from a peak.</li>
-        <li><b>A long bear market could be far worse.</b> Neither 3&times; fund existed in 2000&ndash;02, when QQQ fell 83%. The rule holds the 1&times; fund in declines, so it would have taken most of that fall.</li>
-        <li><b>3&times; funds lose value in choppy markets.</b> They reset daily, so swings without a trend erode them. Expect 9&ndash;10 switches a year; QQQ switched 15 times in the last 12 months.</li>
-        <li><b>The past may not repeat.</b> The results cover one market history, mostly a strong, low-rate, tech-led era after 2009.</li>
-        <li><b>Taxes and execution.</b> Returns are before tax, and every switch is a sale, so taxes can cut results a lot in a taxable account (<a href="#taxes">see taxes</a>). This page can update hours late: use a broker alert for the actual signal.</li>
-        <li><b>Size it so it&#39;s survivable.</b> Use only money you can leave alone through a 60% drop or worse. Never emergency money.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="sec">
     <p class="section-label">Today</p>
     <div class="status"><div class="card off">
       <h3>QQQ / TQQQ</h3>
@@ -324,6 +285,45 @@
           <tbody><tr><td>Thu, Nov 12, 2026</td><td>to <b>SPY</b></td><td class="num">$757.12</td><td class="num">$757.12</td></tr><tr><td>Wed, Nov 11, 2026</td><td>to <b>SPXL</b></td><td class="num">$759.81</td><td class="num">$756.98</td></tr><tr><td>Thu, Nov 5, 2026</td><td>to <b>SPY</b></td><td class="num">$733.00</td><td class="num">$756.74</td></tr><tr><td>Wed, Nov 4, 2026</td><td>to <b>SPXL</b></td><td class="num">$766.81</td><td class="num">$756.78</td></tr><tr><td>Fri, Oct 30, 2026</td><td>to <b>SPY</b></td><td class="num">$755.72</td><td class="num">$756.11</td></tr><tr><td>Thu, Apr 9, 2026</td><td>to <b>SPXL</b></td><td class="num">$679.91</td><td class="num">$677.56</td></tr></tbody></table></div>
       </div>
     </div>
+  </section>
+
+  <section class="sec">
+    <div class="risk">
+      <h3><i>!</i>Risks: read before using</h3>
+      <ul>
+        <li><b>Big drops are normal.</b> With real funds it has already fallen 52% (SPY / SPXL, 2020) and 56% (QQQ / TQQQ, 2022) from a peak.</li>
+        <li><b>A long bear market could be far worse.</b> Neither 3&times; fund existed in 2000&ndash;02, when QQQ fell 83%. The rule holds the 1&times; fund in declines, so it would have taken most of that fall.</li>
+        <li><b>3&times; funds lose value in choppy markets.</b> They reset daily, so swings without a trend erode them. Expect 9&ndash;10 switches a year; QQQ switched 15 times in the last 12 months.</li>
+        <li><b>The past may not repeat.</b> The results cover one market history, mostly a strong, low-rate, tech-led era after 2009.</li>
+        <li><b>Taxes and execution.</b> Returns are before tax, and every switch is a sale, so taxes can cut results a lot in a taxable account (<a href="#taxes">see taxes</a>). This page can update hours late: use a broker alert for the actual signal.</li>
+        <li><b>Size it so it&#39;s survivable.</b> Use only money you can leave alone through a 60% drop or worse. Never emergency money.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec">
+    <p class="section-label">How it did (backtest)</p>
+    <div class="results"><div class="res">
+      <div class="res-top"><h3>Nasdaq-100: QQQ / TQQQ</h3><span>Feb 2010 – Dec 2026, real fund data</span></div>
+      <div class="headline">
+        <div><b>+13.3 pts</b>a year more than QQQ</div>
+        <div><b>&minus;56%</b>worst drop, vs &minus;82% holding TQQQ</div>
+      </div>
+      <div class="bars"><h4>Return per year</h4><div class="bar one"><span class="lab">QQQ buy &amp; hold</span><span class="track"><span class="fill f-one" style="display:block;width:47.7%"></span></span><span class="val">18.7%</span></div><div class="bar three"><span class="lab">TQQQ buy &amp; hold</span><span class="track"><span class="fill f-three" style="display:block;width:100.0%"></span></span><span class="val">39.2%</span></div><div class="bar strat"><span class="lab">1-3-125</span><span class="track"><span class="fill f-strat" style="display:block;width:81.6%"></span></span><span class="val">32.0%</span></div><h4>Worst drop (peak to low)</h4><div class="bar one"><span class="lab">QQQ buy &amp; hold</span><span class="track"><span class="fill f-one" style="display:block;width:35.0%"></span></span><span class="val">&minus;35%</span></div><div class="bar three"><span class="lab">TQQQ buy &amp; hold</span><span class="track"><span class="fill f-three" style="display:block;width:82.0%"></span></span><span class="val">&minus;82%</span></div><div class="bar strat"><span class="lab">1-3-125</span><span class="track"><span class="fill f-strat" style="display:block;width:56.0%"></span></span><span class="val">&minus;56%</span></div></div>
+    </div><div class="res">
+      <div class="res-top"><h3>S&P 500: SPY / SPXL</h3><span>Nov 2008 – Dec 2026, real fund data</span></div>
+      <div class="headline">
+        <div><b>+12.1 pts</b>a year more than SPY</div>
+        <div><b>&minus;52%</b>worst drop, vs &minus;77% holding SPXL</div>
+      </div>
+      <div class="bars"><h4>Return per year</h4><div class="bar one"><span class="lab">SPY buy &amp; hold</span><span class="track"><span class="fill f-one" style="display:block;width:52.5%"></span></span><span class="val">13.9%</span></div><div class="bar three"><span class="lab">SPXL buy &amp; hold</span><span class="track"><span class="fill f-three" style="display:block;width:100.0%"></span></span><span class="val">26.5%</span></div><div class="bar strat"><span class="lab">1-3-125</span><span class="track"><span class="fill f-strat" style="display:block;width:98.1%"></span></span><span class="val">26.0%</span></div><h4>Worst drop (peak to low)</h4><div class="bar one"><span class="lab">SPY buy &amp; hold</span><span class="track"><span class="fill f-one" style="display:block;width:34.0%"></span></span><span class="val">&minus;34%</span></div><div class="bar three"><span class="lab">SPXL buy &amp; hold</span><span class="track"><span class="fill f-three" style="display:block;width:77.0%"></span></span><span class="val">&minus;77%</span></div><div class="bar strat"><span class="lab">1-3-125</span><span class="track"><span class="fill f-strat" style="display:block;width:52.0%"></span></span><span class="val">&minus;52%</span></div></div>
+    </div></div>
+    <div class="caveat"><b>Not tested through the big crashes.</b> These results use real fund prices only, and the 3&times; funds are young:
+      <b>TQQQ launched in Feb 2010</b> and <b>SPXL in Nov 2008</b>. So neither the <b>2000&ndash;02 dot-com crash</b> nor the main
+      <b>2008 financial crisis</b> is in the test. SPXL&#39;s record catches only the last months of 2008&ndash;09, from its launch to the Mar 2009 low.
+      How the strategy behaves in a crash like those is unknown, and could be much worse than the drops shown here.</div>
+    <p class="small">Real fund prices only, dividends included, trades at the next close, 0.05% per switch, no taxes.
+      The extra return comes from leverage: return per unit of risk is about the same as SPY buy &amp; hold. The switch&#39;s job is to cut the 3&times; fund&#39;s drops.</p>
   </section>
 
   <section class="disclaimer" id="disclaimer">
